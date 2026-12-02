@@ -1,0 +1,279 @@
+{
+  "main": {
+    "id": "bf1535d1f8203781",
+    "type": "split",
+    "children": [
+      {
+        "id": "a1e71cebc4fb5e1d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fa1ae00834d2c456",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "tryhackme/external_recon/eyewitness.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "eyewitness"
+            }
+          },
+          {
+            "id": "303631f1798199f0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "portswigger/server-side/Authentication/Vulnerabilities in authentication mechanisms/Vulnerabilities in multi-factor auth/2FA broken logic(concept and lab-2).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2FA broken logic(concept and lab-2)"
+            }
+          },
+          {
+            "id": "18499dabfd38bed2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "comman_hacking_terms/DNS/Authoritative DNS server.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Authoritative DNS server"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8db3e78254839c80",
+    "type": "split",
+    "children": [
+      {
+        "id": "cddd9e89a6c8424d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "86c4cb7824c89134",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "d7b93a8df81c6617",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "eyewi",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "673be34d707034fe",
+            "type": "leaf",
+            "state": {
+              "type": "starred",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "starred"
+            }
+          },
+          {
+            "id": "e8b90aa21e344369",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 447.1000061035156
+  },
+  "right": {
+    "id": "59258a95442c3a2d",
+    "type": "split",
+    "children": [
+      {
+        "id": "9056e4f4c2aecb6d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "caee59960aa4de18",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "portswigger/server-side/Authentication/Vulnerabilities in authentication mechanisms/Vulnerabilities in multi-factor auth/2FA broken logic(concept and lab-2).md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": true,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "3cd21370c5d665db",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "portswigger/server-side/Authentication/Vulnerabilities in authentication mechanisms/Vulnerabilities in multi-factor auth/2FA broken logic(concept and lab-2).md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "b66106ba1f225db1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "837816ff0e97f7c4",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "portswigger/server-side/Authentication/Vulnerabilities in authentication mechanisms/Vulnerabilities in multi-factor auth/2FA broken logic(concept and lab-2).md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "a79733f2f588184c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "303631f1798199f0",
+  "lastOpenFiles": [
+    "portswigger/server-side/Authentication/Vulnerabilities in authentication mechanisms/Vulnerabilities in multi-factor auth/Brute-forcing 2FA verification codes(lab-3).md",
+    "Tools/gf.md",
+    "portswigger/server-side/Authentication/Vulnerabilities in authentication mechanisms/Vulnerabilities in multi-factor auth/2FA broken logic(concept and lab-2).md",
+    "portswigger/server-side",
+    "portswigger/server-side/Authentication/Vulnerabilities in authentication mechanisms/OAuth 2.0 authentication vulnerabilities/OAuth authentication Part-3.md",
+    "portswigger/server-side/Authentication/Vulnerabilities in authentication mechanisms/OAuth 2.0 authentication vulnerabilities/OAuth authentication Part-2.md",
+    "portswigger/server-side/Authentication/Vulnerabilities in authentication mechanisms/OAuth 2.0 authentication vulnerabilities/Flawed CSRF protection(lab-2).md",
+    "tryhackme/external_recon/eyewitness.md",
+    "Tools/fff.md",
+    "Metasploit/active information gathering/nessus/integrating with nessus.md",
+    "linux_concepts/enumeration.md",
+    "Tools/assetfinder.md",
+    "Tools/setting up recon_profile.md",
+    "Tools/anew.md",
+    "tryhackme/shells/netcat shell stabilisation.md",
+    "tryhackme/shells/Socat.md",
+    "Metasploit/MSFvenom/Introduction to MSFvenom.md",
+    "Metasploit/client-side exploitation and anti-virus bypass/HTA attack.md",
+    "tryhackme/privilege_escalation/Windows/Abusing Service Misconfigurations.md",
+    "tryhackme/external_recon/asset_discoveries.md",
+    "comman_hacking_terms/DNS/DNS record.md",
+    "comman_hacking_terms/DNS/Authoritative DNS server.md",
+    "Metasploit/MSFvenom/meterpreter payloads with trusted certificates.md",
+    "Tools/gau.md",
+    "tryhackme/external_recon/images/eyewitness3.webp",
+    "tryhackme/external_recon/images/eyewitness3.webp.crdownload",
+    "tryhackme/external_recon/images/eyewitness2.webp",
+    "tryhackme/external_recon/images/eyewitness2.webp.crdownload",
+    "tryhackme/external_recon/images/eyewitness1.webp",
+    "tryhackme/external_recon/images/eyewitness1.webp.crdownload",
+    "tryhackme/sqlmap.md",
+    "tryhackme/shells/shells overview.md",
+    "tryhackme/shells/socat encrypted shells.md",
+    "linux_concepts/images/regex3.webp",
+    "linux_concepts/images/regex3.webp.crdownload",
+    "linux_concepts/images/regex2.webp",
+    "linux_concepts/images/regex2.webp.crdownload",
+    "linux_concepts/images/regex1.webp",
+    "linux_concepts/images/regex1.webp.crdownload",
+    "tools",
+    "tryhackme/external_recon/images/assetd1.jpg",
+    "tryhackme/external_recon/images/assetd1.jpg.crdownload",
+    "tryhackme/external_recon/images/assetd1jpg",
+    "tryhackme/SIEM/images/splunk31.png",
+    "linux_concepts/images/java_version2.png",
+    "linux_concepts/images/java_version1.png"
+  ]
+}
