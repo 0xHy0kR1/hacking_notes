@@ -26,7 +26,7 @@
 - Manually by an administrator
 - Manually by the user after successfully completing a CAPTCHA
 
-As the limit is based on the rate of HTTP requests sent from the user's IP address, it is sometimes also possible to bypass this defense if you can work out how to guess multiple passwords with a single request(which is done if credentials sent to the server in the format of json data. check out --> [[Broken brute-force protection, multiple credentials per request]] lab).
+As the limit is based on the rate of HTTP requests sent from the user's IP address, it is sometimes also possible to bypass this defense if you can work out how to guess multiple passwords with a single request(which is done if credentials sent to the server in the format of json data. check out --> [[Broken brute-force protection, multiple credentials per request(lab-5)]] lab).
 
 ## HTTP basic authentication
 - In HTTP basic authentication, the client receives an authentication token from the server, which is constructed by concatenating the username and password, and encoding it in Base64.

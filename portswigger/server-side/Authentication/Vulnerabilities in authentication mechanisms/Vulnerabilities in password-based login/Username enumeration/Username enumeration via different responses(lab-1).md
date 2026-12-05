@@ -1,4 +1,4 @@
-1. Setting up positions in intruder:
+1. Setting up posadsfadsfitions in intruder:
 ![[username_enumeration_via_different_responses1.png]]
 
 2. Setting username payload:
